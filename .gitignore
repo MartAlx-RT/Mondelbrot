@@ -1,0 +1,8 @@
+/report
+
+start/*
+!start/mandelbrot.h
+!start/start.c
+!start/test.sh
+!start/cputemp.py
+!start/makefile
