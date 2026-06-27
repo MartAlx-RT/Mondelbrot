@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #progs=(not_optimized arrays intrinsics)
-progs=(intrinsics arrays)
+progs=(not_optimized arrays sse4)
 #olvls=(0 1 2 3)
 olvls=(1 2 3)
 
